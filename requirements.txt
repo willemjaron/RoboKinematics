@@ -1,0 +1,9 @@
+# Core dependencies for RoboKinematics.
+# Install with:  pip install -r requirements.txt
+
+numpy>=1.24        # matrix operations, SVD, finite differences
+scipy>=1.10        # linear algebra and rotation utilities
+matplotlib>=3.5    # 3D visualization (requires >=3.3 for set_box_aspect)
+
+# Testing (optional -- needed only to run the suite in tests/)
+pytest>=7.0
